@@ -1,0 +1,179 @@
+﻿skill,category,aliases
+Python,언어,파이썬
+Java,언어,자바
+Kotlin,언어,코틀린
+JavaScript,언어,자바스크립트;JS
+TypeScript,언어,타입스크립트;TS
+Go,언어,Golang;Go언어;고랭
+C++,언어,C/C++;Cpp
+C#,언어,
+Scala,언어,스칼라
+Swift,언어,스위프트
+Objective-C,언어,ObjC
+Rust,언어,러스트
+Ruby,언어,루비
+PHP,언어,
+R,언어,R언어
+SQL,언어,
+Shell Script,언어,Shell;Bash;쉘 스크립트;셸 스크립트;PowerShell
+Perl,언어,
+Dart,언어,
+Spring,백엔드,스프링;Spring Boot;SpringBoot;스프링부트;Spring Framework;Spring Cloud;Spring Batch;WebFlux;Spring WebFlux
+JPA,백엔드,Hibernate;QueryDSL
+Node.js,백엔드,Node;NodeJS
+NestJS,백엔드,Nest.js
+Express,백엔드,Express.js
+Django,백엔드,장고
+FastAPI,백엔드,
+Flask,백엔드,
+Netty,백엔드,
+gRPC,백엔드,
+GraphQL,백엔드,
+REST API,백엔드,RESTful;REST;RESTful API
+JVM,백엔드,
+Tomcat,백엔드,
+Nginx,백엔드,
+React,프론트엔드,리액트;React.js;ReactJS
+Vue.js,프론트엔드,Vue;Vue3;Nuxt;Nuxt.js
+Angular,프론트엔드,
+Next.js,프론트엔드,NextJS
+HTML/CSS,프론트엔드,HTML;CSS;HTML5;CSS3
+Redux,프론트엔드,
+React Query,프론트엔드,TanStack Query;react-query
+Recoil,프론트엔드,
+Zustand,프론트엔드,
+Jotai,프론트엔드,
+Webpack,프론트엔드,웹팩
+Vite,프론트엔드,
+Babel,프론트엔드,
+Storybook,프론트엔드,
+Jest,프론트엔드,
+Playwright,프론트엔드,
+WebGL,프론트엔드,
+Android,모바일,안드로이드
+iOS,모바일,
+SwiftUI,모바일,
+Jetpack Compose,모바일,Jetpack
+React Native,모바일,리액트 네이티브
+Flutter,모바일,플러터
+MySQL,DB,
+PostgreSQL,DB,Postgres
+Oracle,DB,오라클
+MongoDB,DB,몽고DB
+Redis,DB,레디스
+Cassandra,DB,
+HBase,DB,
+Elasticsearch,DB,엘라스틱서치;Elastic Search;ELK;OpenSearch
+Memcached,DB,
+NoSQL,DB,
+RDBMS,DB,RDB
+ClickHouse,DB,
+Aurora,DB,
+Kafka,데이터,카프카;Kafka Streams;Kafka Connect
+Spark,데이터,스파크;PySpark;Spark Streaming
+Hadoop,데이터,하둡;HDFS;Hadoop Ecosystem
+Hive,데이터,하이브
+Airflow,데이터,에어플로우
+Flink,데이터,플링크
+Trino,데이터,Presto
+Impala,데이터,
+Iceberg,데이터,
+Hudi,데이터,
+dbt,데이터,
+BigQuery,데이터,빅쿼리
+Snowflake,데이터,
+Redshift,데이터,
+StarRocks,데이터,
+Druid,데이터,
+NiFi,데이터,
+ETL,데이터,ELT;ETL/ELT
+Tableau,데이터,태블로
+Power BI,데이터,PowerBI
+Looker,데이터,
+Redash,데이터,
+Superset,데이터,
+Pandas,데이터,판다스
+PyTorch,AI/ML,파이토치
+TensorFlow,AI/ML,텐서플로우;텐서플로
+Hugging Face,AI/ML,HuggingFace;Transformers
+scikit-learn,AI/ML,sklearn;사이킷런
+XGBoost,AI/ML,
+LightGBM,AI/ML,
+Machine Learning,AI/ML,머신러닝;ML;기계학습
+Deep Learning,AI/ML,딥러닝
+LLM,AI/ML,대규모 언어 모델;거대 언어 모델;Large Language Model
+RAG,AI/ML,Retrieval-Augmented Generation
+NLP,AI/ML,자연어처리;자연어 처리
+Computer Vision,AI/ML,컴퓨터 비전;컴퓨터비전
+Recommender System,AI/ML,추천 시스템;추천시스템;추천 모델
+Reinforcement Learning,AI/ML,강화학습;RL
+Fine-tuning,AI/ML,파인튜닝;파인 튜닝;SFT;Fine-tune
+LangChain,AI/ML,랭체인
+LangGraph,AI/ML,
+vLLM,AI/ML,
+SGLang,AI/ML,
+Triton,AI/ML,Triton Inference Server
+TensorRT,AI/ML,
+ONNX,AI/ML,
+CUDA,AI/ML,
+DeepSpeed,AI/ML,
+Ray,AI/ML,
+MLflow,AI/ML,
+Kubeflow,AI/ML,
+MLOps,AI/ML,LLMOps
+AI Agent,AI/ML,에이전트;Agentic;AI 에이전트;Multi-agent
+MCP,AI/ML,Model Context Protocol
+Vector DB,AI/ML,벡터 DB;벡터DB;Vector Database
+AWS,클라우드/인프라,아마존 웹 서비스;Amazon Web Services;EC2;S3;EKS;RDS;EMR;Lambda
+GCP,클라우드/인프라,Google Cloud;구글 클라우드
+Azure,클라우드/인프라,애저
+NCP,클라우드/인프라,Naver Cloud;네이버 클라우드
+OpenStack,클라우드/인프라,오픈스택
+Kubernetes,클라우드/인프라,쿠버네티스;K8s
+Docker,클라우드/인프라,도커
+Linux,클라우드/인프라,리눅스;Unix;유닉스
+Terraform,클라우드/인프라,테라폼
+Ansible,클라우드/인프라,
+Helm,클라우드/인프라,
+Istio,클라우드/인프라,Service Mesh;서비스 메시
+Envoy,클라우드/인프라,
+Prometheus,클라우드/인프라,프로메테우스
+Grafana,클라우드/인프라,그라파나
+OpenTelemetry,클라우드/인프라,
+Observability,클라우드/인프라,관측성;모니터링 시스템
+IaC,클라우드/인프라,Infrastructure as Code
+VMware,클라우드/인프라,
+CI/CD,DevOps,CI;CD;지속적 통합;지속적 배포
+Git,DevOps,깃;GitHub;GitLab
+Jenkins,DevOps,젠킨스
+GitHub Actions,DevOps,
+ArgoCD,DevOps,Argo CD;Argo
+GitOps,DevOps,
+DevOps,DevOps,데브옵스;DevSecOps
+SRE,DevOps,
+MSA,아키텍처,마이크로서비스;Microservices;Microservice Architecture
+DDD,아키텍처,도메인 주도 설계;Domain Driven Design
+TDD,아키텍처,테스트 주도 개발
+Event-Driven,아키텍처,이벤트 드리븐;이벤트 기반 아키텍처;EDA
+OOP,아키텍처,객체지향;객체 지향
+TCP/IP,네트워크,TCP;HTTP;네트워크 프로토콜
+DNS,네트워크,
+CDN,네트워크,
+SIEM,보안,
+EDR,보안,
+WAF,보안,웹 방화벽
+DLP,보안,
+IAM,보안,접근 제어
+ISMS-P,보안,ISMS;정보보호 관리체계
+ISO 27001,보안,ISO27001;ISO/IEC 27001
+PCI-DSS,보안,PCI DSS
+CISSP,보안,
+CISA,보안,
+OWASP,보안,
+MITRE ATT&CK,보안,MITRE
+Splunk,보안,
+Zero Trust,보안,제로 트러스트;제로트러스트
+Jira,협업도구,지라
+Confluence,협업도구,컨플루언스
+Figma,협업도구,피그마
+Slack,협업도구,슬랙

@@ -1,0 +1,5 @@
+numpy
+pandas
+requests
+sentence-transformers   # EMB_BASE_URL을 쓰지 않고 로컬에서 임베딩할 때만 필요
+streamlit               # 데모 화면(app.py)을 쓸 때만 필요
